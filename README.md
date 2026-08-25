@@ -25,4 +25,4 @@ This project demonstrates basic data mining techniques using Python.
 Open the notebook and run all cells.
 
 ## Author
-Shaina Evangeline
+Y. SHAINA SRUJITHA
